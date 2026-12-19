@@ -171,7 +171,7 @@ confirmed or amended before the assessment (flagged in Outstanding items).
 
 → *“Cumulatively, more than **1,764,542** user sessions have used RealTimeCat's products; cumulative classroom rooms exceed **184,498**; teaching usage over the most recent 12 months totalled **49,260** hours.”* [The source prints 授课市场, “teaching market” — evidently a typo for 时长, “teaching hours”; rendered accordingly.]
 
-## 14. Pencil News founder interview, 28 Oct 2016 (`entrepreneurship-public-evidence-snapshots-2026-11-21.pdf`, pp.2–4)
+## 14. Pencil News founder interview, 28 Oct 2016 (`web/pencilnews-2016-interview.pdf`)
 
 **Hong Kong origin (a):**
 > 以2013年为界，之前，韩锐在香港开了家教育视频软件公司（LearningTech Ltd.）……他决定直接把香港公司的模式搬到北京……并于2014年年底创立了实时猫。
@@ -198,25 +198,14 @@ confirmed or amended before the assessment (flagged in Outstanding items).
 
 → *“Most patients live in remote rural areas … because the hospital connected to RealTimeCat's video-communication service … doctors can conduct remote consultations and adjust device parameters over the video link.”* (The passage concerns Parkinson's-device patients.)
 
-## 15. 36Kr PitchHub company record (same snapshot PDF, pp.5–6)
+## 15. 36Kr PitchHub company record (`web/36kr-pitchhub-rtc.png`)
 
 > 公司于2012年成立于香港，并于2014年迁至北京。
 > 韩锐，实时猫创始人兼CEO。
 
 → *“The company was founded in Hong Kong in 2012 and relocated to Beijing in 2014.” / “Han Rui, founder and CEO of RealTimeCat.”*
 
-## 16. 2014 Business Proposal (same snapshot PDF, pp.34–38) — English original
-
-> Business Proposal — Cloud-based RESTful Online Learning Platform API Development for the Application of TSSSU@HKU in 2014-2015 Financial Year — October 31, 2014 — Han Rui, Managing Director — LearningTech Asia Limited (Hong Kong)
-> “From 2013, the year of online education, eLearning, and MOOCs, the orders we have received have increased greatly, most of which were related to building online classrooms and other educational platforms.”
-> “…two related business products finished and sold in the year of 2014 by the two applicants” — “1. Online Tutoring Platform for SMEs.” and “2. Virtual Meeting Room Manager” [based on the open-source BigBlueButton, connected to their own video cloud].
-> “After two months of release, this software has supported more than two hundred inter-continental online meetings/course sessions for our clients at a very reasonable price.”
-
-→ Quoted verbatim; no rendering needed. (TSSSU@HKU = an HKU application scheme; the proposal is contemporaneous with the products it lists.)
-
----
-
-## 17. Short renderings — public records already in English or translated inline
+## 16. Short renderings — public records already in English or translated inline
 
 - **Baijiayun Linctime launch, 1 Aug 2018** (`web/baijiayun-lichnc-2018.png`): announcement of the Linctime (连刻) WebRTC small-class product — title and date as shown on the page.
 - **Engineer bio** (`web/bagevent-chencong.png`): “现任百家云研发工程师……负责百家云的WebRTC架构搭建。曾担任实时猫WebRTC后端架构师” → *“Now R&amp;D Engineer at Baijiayun, responsible for building Baijiayun's WebRTC architecture; formerly WebRTC backend architect at RealTimeCat.”*
