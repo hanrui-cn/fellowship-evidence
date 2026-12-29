@@ -1,4 +1,4 @@
-# Support email — Shenyi Song ( Responsibility statement, last BCS application )
+# Support email — Shenyi Song
 
 > **Public profile:** https://www.linkedin.com/in/shenyi-song-62a3b56b/
 
