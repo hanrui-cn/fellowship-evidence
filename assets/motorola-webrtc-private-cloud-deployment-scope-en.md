@@ -13,7 +13,7 @@ ATTN: __________
 
 **Purpose of this document**
 
-This statement defines the main objectives, deliverables, work to be carried out and completion criteria for the specified project that Beijing Letake Technology Co., Ltd. will implement for the client.
+This statement defines the main objectives, deliverables, work to be carried out and completion criteria for the specified project that Beijing LearningTech Technology Co., Ltd. will implement for the client.
 
 1. RealTimeCat will remotely install the private-cloud video server for Motorola.
 
@@ -31,4 +31,4 @@ This document is made in duplicate; both parties sign to confirm that its conten
 
 Party A: ______  Date: ______　　Party B: ______  Date: ______
 
-DOC# LT-301 / LAST UPDATE MARCH 2015. Beijing Letake Technology Co., Ltd. and Letake (Hong Kong) Education Technology Co. are professional organisations providing enterprise informatisation services in education and finance and other fields. Beijing branch address: Room 401, Tower A, Yingchuang Power Building, No. 1 Shangdi East Road, Haidian District, Beijing.
+DOC# LT-301 / LAST UPDATE MARCH 2015. Beijing LearningTech Technology Co., Ltd. and LearningTech (Hong Kong) Education Technology Co. are professional organisations providing enterprise informatisation services in education and finance and other fields. Beijing branch address: Room 401, Tower A, Yingchuang Power Building, No. 1 Shangdi East Road, Haidian District, Beijing.

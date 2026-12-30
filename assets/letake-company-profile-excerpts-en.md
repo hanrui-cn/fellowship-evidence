@@ -1,8 +1,8 @@
-# Company Profile Excerpts — Letake (excerpt English translation)
+# Company Profile Excerpts — LearningTech (excerpt English translation)
 
 > Excerpt translation of the cited passages of the Chinese original `letake-company-profile-excerpts.pdf` (2 pages). The Chinese original is authoritative. Overview items 2–3 and the core technical assets list are omitted.
 
-**Beijing Letake Technology – LincTime Classroom**
+**Beijing LearningTech Technology – LincTime Classroom**
 
 **Overview**
 

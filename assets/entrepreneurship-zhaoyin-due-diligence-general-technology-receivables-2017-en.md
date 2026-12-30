@@ -1,6 +1,6 @@
 # Zhaoyin Capital Due Diligence Report — Accounts Receivable (English translation)
 
-> Translation of the Chinese original `entrepreneurship-zhaoyin-due-diligence-general-technology-receivables-2017.pdf` (2-page scan, report pp. 27–28; Zhaoyin Capital's due diligence report on Beijing Letake Technology Co., Ltd., July 2017). The Chinese original is authoritative. This translation covers sections 3.1–3.2 only; the §2.4 tax-rate table on page 1 is omitted. In table (1), the original gives the age of the Hangzhou Chuansheng balance as one to two years.
+> Translation of the Chinese original `entrepreneurship-zhaoyin-due-diligence-general-technology-receivables-2017.pdf` (2-page scan, report pp. 27–28; Zhaoyin Capital's due diligence report on Beijing LearningTech Technology Co., Ltd., July 2017). The Chinese original is authoritative. This translation covers sections 3.1–3.2 only; the §2.4 tax-rate table on page 1 is omitted. In table (1), the original gives the age of the Hangzhou Chuansheng balance as one to two years.
 
 ## 3. Main assets
 

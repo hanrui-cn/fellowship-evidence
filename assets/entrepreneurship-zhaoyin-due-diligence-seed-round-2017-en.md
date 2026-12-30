@@ -1,8 +1,8 @@
 # Zhaoyin Capital Due Diligence Report — Cover and Seed Round (English translation)
 
-> Translation of the Chinese original `entrepreneurship-zhaoyin-due-diligence-seed-round-2017.pdf` (3-page scan: cover + report pp. 4–5; Zhaoyin Capital's due diligence report on Beijing Letake Technology Co., Ltd., July 2017). The Chinese original is authoritative. This translation covers the cover, the legal-representative line on report p. 4, and the seed-round passage and shareholding table on report p. 5; the rest of report p. 4 (basic information and company history) and the later 2017 equity-change and employee-shareholding-platform passages on p. 5 are omitted. The report does not state the amount raised in the seed round on this page.
+> Translation of the Chinese original `entrepreneurship-zhaoyin-due-diligence-seed-round-2017.pdf` (3-page scan: cover + report pp. 4–5; Zhaoyin Capital's due diligence report on Beijing LearningTech Technology Co., Ltd., July 2017). The Chinese original is authoritative. This translation covers the cover, the legal-representative line on report p. 4, and the seed-round passage and shareholding table on report p. 5; the rest of report p. 4 (basic information and company history) and the later 2017 equity-change and employee-shareholding-platform passages on p. 5 are omitted. The report does not state the amount raised in the seed round on this page.
 
-**Beijing Letake Technology Co., Ltd.**
+**Beijing LearningTech Technology Co., Ltd.**
 
 **Due Diligence Report**
 

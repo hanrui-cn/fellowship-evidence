@@ -140,7 +140,7 @@ confirmed or amended before the assessment (flagged in Outstanding items).
 > 发证时间：2017年10月25日
 > 有效期：三年 [four round red approval-authority seals]
 
-→ *National High-Tech Enterprise certificate. Enterprise: **Beijing Letake Technology Co., Ltd.** Certificate no. **GR201711003470**; issued **25 October 2017**; validity three years; seals of the Beijing Municipal Science and Technology Commission, Beijing Municipal Finance Bureau, Beijing State Taxation Bureau and Beijing Local Taxation Bureau.*
+→ *National High-Tech Enterprise certificate. Enterprise: **Beijing LearningTech Technology Co., Ltd.** Certificate no. **GR201711003470**; issued **25 October 2017**; validity three years; seals of the Beijing Municipal Science and Technology Commission, Beijing Municipal Finance Bureau, Beijing State Taxation Bureau and Beijing Local Taxation Bureau.*
 
 ## 11. Product brochure pricing (same excerpt PDF, p.9)
 
@@ -203,7 +203,7 @@ Excerpts of the signed agreement (original pages 1–12; English cover page). Re
 > 转让方控股股东：韩锐（丙方）
 > …双方于 2018 年 6 月 6 日签署本协议。
 
-→ *Technology Purchase and Employment Relationship Transfer Agreement. Transferor (Party A): Beijing Letake Technology Co., Ltd. (legal representative: Han Rui). Transferee (Party B): Beijing Baijiayun Vision Technology Co., Ltd. (legal representative: Li Gangjiang). Controlling shareholder of the transferor (Party C): Han Rui. The agreement was signed on **6 June 2018**.*
+→ *Technology Purchase and Employment Relationship Transfer Agreement. Transferor (Party A): Beijing LearningTech Technology Co., Ltd. (legal representative: Han Rui). Transferee (Party B): Beijing Baijiayun Vision Technology Co., Ltd. (legal representative: Li Gangjiang). Controlling shareholder of the transferor (Party C): Han Rui. The agreement was signed on **6 June 2018**.*
 
 **Recitals 3–5 (original pp.1–2):**
 > 3.丙方系甲方的控股股东、实际控制人，持有甲方 [redacted] 的股权，在甲方担任法定代表人、执行董事、总经理职务…

@@ -1,8 +1,8 @@
-# Enterprise Partner List — Letake (full English translation)
+# Enterprise Partner List — LearningTech (full English translation)
 
 > Translation of the Chinese original `letake-partner-list-2016-11.png` (1 page, company-sealed, dated 2 November 2016). The Chinese original is authoritative.
 
-**Beijing Letake Technology Co., Ltd.**
+**Beijing LearningTech Technology Co., Ltd.**
 
 **Brief list of partner enterprises and strategic partners**
 
@@ -20,8 +20,8 @@
 | DaoCloud | Docker technology and infrastructure cooperation *(handwritten)* |
 | Qiniu Cloud Storage | CDN cooperation *(handwritten)* |
 
-\* To request cooperation case studies and verification, please contact Beijing Letake Technology Co., Ltd. — https://learning-tech.com
+\* To request cooperation case studies and verification, please contact Beijing LearningTech Technology Co., Ltd. — https://learning-tech.com
 
-Company seal: Beijing Letake Technology Co., Ltd., 2 November 2016.
+Company seal: Beijing LearningTech Technology Co., Ltd., 2 November 2016.
 
-Handwritten note (with company seal): "Selected excerpt, for Guotai Fortune's records. Beijing Letake Technology Co., Ltd., 21 November 2016."
+Handwritten note (with company seal): "Selected excerpt, for Guotai Fortune's records. Beijing LearningTech Technology Co., Ltd., 21 November 2016."
