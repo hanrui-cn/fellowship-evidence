@@ -4,7 +4,7 @@ Companion to `../index.html`. The Chinese-language originals are authoritative;
 this file renders their load-bearing content in English, with file and page
 references. Transcriptions were made from the original documents (text layer
 where present, high-resolution visual read for scanned pages; numerals
-cross-checked). Bracketed notes mark unclear or anomalous source text.
+cross-checked). Bracketed notes mark unclear or anomalous source text. Entrepreneurship R3 documents (due diligence, market results, partner list, company profile, Motorola scope, Huawei terms) are translated in per-document files beside their originals. The Zhaoyin due-diligence audit-basis passage (report p. 6: Beijing Luyuwen CPA; standard unqualified opinions; report nos. C078 and C079) belongs to the combined 10-page excerpt file (`entrepreneurship-existing-evidence-excerpts-2026-11-21.pdf`), not to the split due-diligence PDFs.
 
 ---
 
@@ -142,36 +142,13 @@ confirmed or amended before the assessment (flagged in Outstanding items).
 
 → *National High-Tech Enterprise certificate. Enterprise: **Beijing Letake Technology Co., Ltd.** Certificate no. **GR201711003470**; issued **25 October 2017**; validity three years; seals of the Beijing Municipal Science and Technology Commission, Beijing Municipal Finance Bureau, Beijing State Taxation Bureau and Beijing Local Taxation Bureau.*
 
-## 11. Zhaoyin Capital due-diligence report (same excerpt PDF)
-
-**Cover (p.3):** 北京乐塔克科技有限公司 尽职调查报告 兆尹资本 2017年7月 → *Due diligence report on Beijing Letake Technology Co., Ltd., Zhaoyin Capital, July 2017.*
-**Legal representative (p.4):** 法定代表人：韩锐 → *Legal representative: Han Rui.*
-**Seed round (p.5):**
-> 北京乐塔克科技有限公司于2016年10月完成了种子轮融资。融资交割后股权结构如下：
-
-→ *“The company completed its seed funding round in October 2016. The post-closing shareholding structure is as follows:”* (no amount stated on this line).
-**Audit basis (p.6):**
-> 公司聘请北京陆宇文会计师事务所（普通合伙）对本公司2015年度、2016年度财务会计报告实施了审计，并出具了编号为陆宇文审字【2017】第C078号、第C079号的标准无保留意见的审计报告。
-
-→ *“The company engaged Beijing Luyuwen CPA firm to audit its 2015 and 2016 financial statements, which received standard unqualified audit opinions, report nos. C078 and C079 (2017 series).”*
-**Receivables (p.7):**
-> 公司应收帐款比较健康，一年内的应收帐款比率在95.88%，且主要应收帐款方为中央企业-中国通用技术(集团)控股有限责任公司，因此不存在坏账风险。
-
-→ *“Receivables are healthy: 95.88% fall within one year, and the principal receivable counterparty is the central state-owned enterprise China General Technology Group (Holding) Co., Ltd.”* Detail table (p.8) also lists Shanghai General Identity Technology Research Institute accounts.
-
-## 12. Product brochure pricing (same excerpt PDF, p.9)
+## 11. Product brochure pricing (same excerpt PDF, p.9)
 
 > 价格：按使用时长付款，￥0.01/端/分钟
 
 → *Pricing: “Pay by usage duration — RMB 0.01 per endpoint per minute.”* The same page's usage flow: technical demo → register a developer account and choose the SDK (Web/JavaScript, Android, iOS) → server API references → developer console monitoring and support.
 
-## 13. Zhaoyin Capital investment proposal, p.25 (same excerpt PDF, p.10)
-
-> 累计已经有超过 1,764,542 人次使用实时猫的产品，累计教室房间数量超过 184,498 间，最近 12 个月的累计授课市场为 49,260 小时。
-
-→ *“Cumulatively, more than **1,764,542** user sessions have used RealTimeCat's products; cumulative classroom rooms exceed **184,498**; teaching usage over the most recent 12 months totalled **49,260** hours.”* [The source prints 授课市场, “teaching market” — evidently a typo for 时长, “teaching hours”; rendered accordingly.]
-
-## 14. Pencil News founder interview, 28 Oct 2016 (`web/pencilnews-2016-interview.pdf`)
+## 12. Pencil News founder interview, 28 Oct 2016 (`web/pencilnews-2016-interview.pdf`)
 
 **Hong Kong origin (a):**
 > 以2013年为界，之前，韩锐在香港开了家教育视频软件公司（LearningTech Ltd.）……他决定直接把香港公司的模式搬到北京……并于2014年年底创立了实时猫。
@@ -198,14 +175,14 @@ confirmed or amended before the assessment (flagged in Outstanding items).
 
 → *“Most patients live in remote rural areas … because the hospital connected to RealTimeCat's video-communication service … doctors can conduct remote consultations and adjust device parameters over the video link.”* (The passage concerns Parkinson's-device patients.)
 
-## 15. 36Kr PitchHub company record (`web/36kr-pitchhub-rtc.png`)
+## 13. 36Kr PitchHub company record (`web/36kr-pitchhub-rtc.png`)
 
 > 公司于2012年成立于香港，并于2014年迁至北京。
 > 韩锐，实时猫创始人兼CEO。
 
 → *“The company was founded in Hong Kong in 2012 and relocated to Beijing in 2014.” / “Han Rui, founder and CEO of RealTimeCat.”*
 
-## 16. Short renderings — public records already in English or translated inline
+## 14. Short renderings — public records already in English or translated inline
 
 - **Baijiayun Linctime launch, 1 Aug 2018** (`web/baijiayun-lichnc-2018.png`): announcement of the Linctime (连刻) WebRTC small-class product — title and date as shown on the page.
 - **Engineer bio** (`web/bagevent-chencong.png`): “现任百家云研发工程师……负责百家云的WebRTC架构搭建。曾担任实时猫WebRTC后端架构师” → *“Now R&amp;D Engineer at Baijiayun, responsible for building Baijiayun's WebRTC architecture; formerly WebRTC backend architect at RealTimeCat.”*
@@ -214,3 +191,66 @@ confirmed or amended before the assessment (flagged in Outstanding items).
 - **RealTimeCat website, archived 10 Mar 2017** (`web/shishimao-wayback.png`): page title “实时猫 - 快速，灵活，高品质的视频通信公有云” → *“RealTimeCat — a fast, flexible, high-quality video-communication public cloud.”*
 - **RealTimeCat engineering blog, archived 13 Jun 2017** (`web/blog-shishimao-wayback.png`): site title “实时猫博客” → *“RealTimeCat blog”* — technical articles from the product team.
 - **Linctime Class website, archived 17 Aug 2018** (`web/linctime-wayback.png`): page title “在线教育互动直播云课堂解决方案 - 连刻教室” → *“Online-education interactive live cloud-classroom solution — Linctime Class.”*
+
+## 15. LearningTech–Baijiayun acquisition agreement (`learningtech-baijiayun-acquisition-agreement-excerpts.pdf`, scanned signed copy)
+
+Excerpts of the signed agreement (original pages 1–12; English cover page). Redacted figures are marked [redacted] in the PDF.
+
+**Title, parties and execution (excerpt pp.2–3; original pp.1–2):**
+> 技术购买和人员劳动关系迁移协议
+> 转让方（甲方）：北京乐塔克科技有限公司　法定代表人：韩锐
+> 受让方（乙方）：北京百家视联科技有限公司　法定代表人：李钢江
+> 转让方控股股东：韩锐（丙方）
+> …双方于 2018 年 6 月 6 日签署本协议。
+
+→ *Technology Purchase and Employment Relationship Transfer Agreement. Transferor (Party A): Beijing Letake Technology Co., Ltd. (legal representative: Han Rui). Transferee (Party B): Beijing Baijiayun Vision Technology Co., Ltd. (legal representative: Li Gangjiang). Controlling shareholder of the transferor (Party C): Han Rui. The agreement was signed on **6 June 2018**.*
+
+**Recitals 3–5 (original pp.1–2):**
+> 3.丙方系甲方的控股股东、实际控制人，持有甲方 [redacted] 的股权，在甲方担任法定代表人、执行董事、总经理职务…
+> 4.甲方拟通过资产（包括计算机源代码、技术、知识产权）有偿转让的及甲方部分或全部人员的劳动关系迁移至乙方的方式，将甲方的主要业务出让给乙方。…甲方确认，已经获得甲方董事会和股东会的授权，进行此项交易，并且交易所得全部价款支付给丙方。…
+> 5.各方一致确认，甲方的人员将其劳动关系迁移至乙方并承诺一定期限的服务期，对乙方收购甲方的资产至关重要，没有上述人员的劳动关系迁移及持续研发服务，乙方购买甲方的资产将失去意义。
+
+→ *Party C is the transferor's controlling shareholder and actual controller (shareholding redacted) and serves as its legal representative, executive director and general manager. The transferor transfers its main business to the transferee by transferring assets (including computer source code, technology and intellectual property) for consideration and migrating some or all of its employees' employment relationships. The transferor confirms board and shareholder authorisation and that all proceeds are paid to Party C. The parties confirm that the employees' migration and a committed service period are essential to the acquisition.*
+
+**Personnel migration (original p.3; Chapter 1):**
+> 1.1 …于 2018 年 6 月 10 日前与甲方解除现有《劳动合同》，并于解除同日与乙方签订新的《劳动合同》，完成员工劳动关系迁移。
+> 1.4 甲方的核心员工…有义务与乙方签订至少在乙方公司工作 180 天的，锁定最小工作日数的合同。
+
+→ *Employees transfer by terminating their existing labour contracts with the transferor and signing new contracts with the transferee on the same day, by 10 June 2018. Core employees undertake to sign contracts for at least 180 days' service at the transferee.*
+
+**Technology and assets (original pp.3–4; Chapter 2):**
+> 2.1 甲方有义务将协议约定的计算机源代码，计算机程序，计算机产品，技术文档和说明文件转让予乙方…
+> 2.2 甲方有义务将本协议及附件约定的知识产权在签订合同 30 个工作日内全部转让予乙方。…
+> 2.3 甲方有义务将双方经协商确定的，研发所需固定资产转让予乙方…
+> 2.4 甲方和丙方保证丙方未来 3 年所在…的公司，不得招募甲方转让给乙方的任何人员。…
+
+→ *The transferor transfers the agreed source code, computer programs, computer products, technical documentation and specifications; the intellectual property listed in the annexes, within 30 working days of signing; and the agreed R&D fixed assets. For three years, companies in which Party C is invested, controls or holds office may not recruit any employee transferred to the transferee.*
+
+**Price, payment and lock-up bonus (original pp.4–5; Chapters 3–5):**
+> 第三条 价款　转让总价为现金人民币 [redacted]。
+> 第五条 锁定服务期奖金　三方协商一致，由乙方承诺支付锁定服务期奖金总计人民币 [redacted]，用于奖励在乙方工作的甲方人员。
+
+→ *Article 3 Price: total price in cash, RMB [redacted]. Article 4: paid in one instalment to Party C's designated bank account (account details redacted), after tax. Article 5: a lock-up service bonus totalling RMB [redacted] is payable to the transferor's employees working at the transferee after all core employees complete the 180-day lock-up period.*
+
+**Cooperation, liquidated damages and late payment (original pp.5–6):**
+> 7.5 …乙方承诺在本协议签订完成的 30 日内，与丙方签署新的《产品和市场合作合同》。…丙方享受 [redacted] 的分成。…
+> 8.2 …甲方及丙方还应当向乙方支付人民币 [redacted] 的赔偿。…
+> 9.1 …每延迟支付款项 1 日，乙方应额外支付该笔款项的滞纳金 [redacted]。
+
+→ *Within 30 days of signing, the transferee signs a new Product and Market Cooperation Contract with Party C, under which Party C receives [redacted] of sales; liquidated damages of RMB [redacted] and a daily late-payment charge of [redacted] apply.*
+
+**Annexes (excerpt pp.10–13; original pp.9–12):**
+> 附件 员工列表 — 姓名 / 现职位 / 税前年薪（千元人民币）[salary column redacted]
+> 核心员工：成超，陈聪，易锴。其它员工为非核心员工，包括：张志，井伟明，高歌，楼燕。
+> 附件 资产列表 — 固定资产：测试用服务器 1 台；知识产权（软件著作权）：实时猫网页版实时视频通信软件、实时猫在线客服系统软件、实时猫 Android 版实时视频通信软件、实时猫 iOS 版实时视频通信软件、实时猫文件传输软件、实时猫实时视频会议系统软件；技术、产品和源代码：连刻教室产品及设计 v1.0、WebRTC 实时通信（服务器技术、数据和监控技术、开发工具包（SDK）技术）；交付形式：技术人员迁移和源代码仓库迁移。
+
+→ *Annex 1 — Employee list: seven employees with positions (salary column redacted). Core employees: Cheng Chao, Chen Cong, Yi Kai; non-core: Zhang Zhi, Jing Weiming, Gao Ge, Lou Yan. Annex 2 — Asset list: fixed assets: one test server; intellectual property (software copyrights): RealTimeCat web-edition real-time video communication software, online customer-service system software, Android-edition and iOS-edition real-time video communication software, file-transfer software, and real-time video-conferencing system software; technology, products and source code: Linctime Class product and design v1.0 and WebRTC real-time communication (server technology; data and monitoring technology; SDK technology), delivered by personnel migration and source-code repository migration.*
+
+**Signature pages (excerpt pp.9, 11, 13; original pp.8, 10, 12):**
+> 甲方（盖章）北京乐塔克科技有限公司　法定代表人：韩锐（签字）
+> 乙方（盖章）北京百家视联科技有限公司　法定代表人：李钢江（签字）
+> 丙方：韩锐（签字）
+
+→ *Company seals and signatures of Party A (Han Rui), Party B (Li Gangjiang) and Party C (Han Rui) appear on the agreement and on Annexes 1 and 2.*
+
+**Notes:** Annex 3 (lock-up bonus allocation by employee, original pp.13–14) is not included in the excerpt PDF. The Annex 1 and Annex 2 headings refer to the agreement as signed in May 2018; the agreement body gives 6 June 2018. The original numbers the price chapter “第二章” a second time.

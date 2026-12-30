@@ -16,7 +16,7 @@ dossier/
     ├── publications.html    # Seven papers, roles, venue records and local PDFs
     ├── patents.html         # Complete patent list (18 patents and applications)
     ├── papers/              # Six full papers plus the HELDR first-page record
-    ├── english-renderings.md  # English renderings of Chinese-language originals
+    ├── english-renderings.md  # English renderings of other Chinese-language originals
     ├── *.pdf / *.md           # Evidence documents
     └── web/                   # Archived public records and downloaded originals
 ```
@@ -36,7 +36,6 @@ dossier/
   displaying every mirror alongside each primary source.
 - `index.html` and `assets/patents.html` carry `noindex, nofollow`; `robots.txt`
   disallows crawling across the published evidence site.
-- Chinese-language originals are authoritative; English renderings are in
-  `assets/english-renderings.md`.
+- Chinese-language originals are authoritative. Entrepreneurship R3 documents and the NKRP participant roster have an English translation beside them as `<name>-en.md` (plus a `<name>-zh.md` transcription where the original is a scan or image); other Chinese-language originals are rendered in `assets/english-renderings.md`.
 
 Open `index.html` in a browser. The page is self-contained, responsive and printable.
